@@ -405,3 +405,4 @@ log 400
 log 401
 log 402
 log 403
+log 404
